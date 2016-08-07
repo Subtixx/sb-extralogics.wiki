@@ -1,3 +1,6 @@
+## Samples
+* [[Auto Healing with the Effect Station|Sample-Autohealer]]
+
 ## Analog
 * [[Analog Clock|Analog-Clock]]
 * [[Binarizer]]
