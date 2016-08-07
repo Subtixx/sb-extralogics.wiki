@@ -1,3 +1,6 @@
+## Description
+> The operator can perform various arithmetic functions. Incldung adding (+), subtracting (-), multiplying (*) and dividing (/)
+
 ## Type
 > Digital
 
