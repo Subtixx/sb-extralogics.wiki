@@ -1,3 +1,6 @@
+## Description
+> The entity scanner outputs a constant signal depending on the active state. In state 0 (Max HP Mode) it outputs the maximum HP the closest entity can have. In state 1 (Current HP Mode) it outputs the current HP the closest entity has.
+
 ## Type
 > Digital
 
