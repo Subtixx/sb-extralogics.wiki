@@ -1,3 +1,6 @@
+## Description
+> The analog clock shows the current time in analog format. It also powers output 1 if it's day.
+
 ## Type
 > Analog
 
