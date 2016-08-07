@@ -1,3 +1,6 @@
+## Description
+> The counter outputs a constant value through datawire/digitals, it can be incremented by pulling input 1 high, decremented by pulling input 2 high or resetted to 0 by pulling input 3 high
+
 ## Type
 > Digital
 
