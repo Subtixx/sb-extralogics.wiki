@@ -1,3 +1,6 @@
+## Description
+> The advanced timer is a timer that is more flexible than the vanilla one. It allows configuration of the delay. The current timer delays are possible: 0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0, 64.0, 128.0 (All values in seconds)
+
 ## Type
 > Analog
 
