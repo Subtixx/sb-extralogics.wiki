@@ -1,11 +1,17 @@
+## Description
+> The Link display can visualize numeric values from datawires. If the numeric value is a float, it automatically switches to the float representation
+
 ## Type
 > Digital
 
-## Float representation
+## States
+### Float representation
 ![](http://i.imgur.com/gskPoV9.png)
 
-## Number representation
+### Number representation
 ![](http://i.imgur.com/UWEJnym.png)
+
+## IO
 
 ## Crafting recipe
 
