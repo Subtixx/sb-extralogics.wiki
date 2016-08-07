@@ -3,3 +3,6 @@
 
 ## Number representation
 ![](http://i.imgur.com/V1l5yLI.png)
+
+## Objectname
+`linkdisplaysmall`
