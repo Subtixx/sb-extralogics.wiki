@@ -1,3 +1,6 @@
+## Description
+> The wiretap can be useful to debug datawires. It displays the last 10 messages in a neat GUI window.
+
 ## Type
 > Digital
 
