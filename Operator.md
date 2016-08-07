@@ -1,3 +1,6 @@
+## Type
+> Digital
+
 ## States
 ### Add
 ![](http://i.imgur.com/iqqVLyD.png)
