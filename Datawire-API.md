@@ -1,4 +1,5 @@
-```datawire.init()
+```
+datawire.init()
 datawire.onNodeConnectionChange()
 datawire.update()
 datawire.createConnectionTable()
