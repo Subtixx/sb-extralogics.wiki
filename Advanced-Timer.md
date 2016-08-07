@@ -12,6 +12,7 @@
 
 ### Inputs
  1. Enable/Disable
+
 ### Outputs
  1. Timer output
 
