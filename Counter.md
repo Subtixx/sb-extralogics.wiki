@@ -5,16 +5,15 @@
 
 ![](http://i.imgur.com/wbjAD2l.png)
 
-## Inputs
-
+## IO
 ![](http://i.imgur.com/KNxoRJx.png)
 
+### Inputs
 1. Increment
 2. Decrement
 3. Reset
 
-## Outputs
-
+### Outputs
 1. Counter
 
 ## Crafting recipe
