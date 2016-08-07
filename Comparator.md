@@ -1,3 +1,6 @@
+## Description
+> The comparator can compare two values from datawires/digital inputs. Possible configs are >, <, =.
+
 ## Type
 > Digital/Analog
 
