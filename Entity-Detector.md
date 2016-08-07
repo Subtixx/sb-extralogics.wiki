@@ -1,3 +1,6 @@
+## Description
+> The entity detector can detect various kinds of entities.
+
 ## Type
 > Analog
 
@@ -35,6 +38,9 @@
 
 ### Outputs
  1. Detected (1) / Nothing (0)
+
+### UI
+![](http://i.imgur.com/j5jn7j2.png)
 
 ## Crafting recipe
 
