@@ -4,6 +4,7 @@
 * [[Activator]]
 * [[Advanced Timer]]
 * [[Entity Detector|Entity-Detector]]
+* [[Effect Station|Effect-Station]]
 
 ## Digital
 * [[Comparator]]
