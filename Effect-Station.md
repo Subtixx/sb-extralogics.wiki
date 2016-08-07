@@ -6,6 +6,21 @@
 
 ## States
 
+### Off
+![](http://i.imgur.com/hQw2iFk.png)
+
+### Heal
+![](http://i.imgur.com/w9XQ6Qx.png)
+
+### Fire
+![](http://i.imgur.com/5u7y5XY.png)
+
+### Low gravity
+![](http://i.imgur.com/h2fiJDw.png)
+
+### Glow
+![](http://i.imgur.com/PWLqmhr.png)
+
 ## IO
 
 ### Inputs
