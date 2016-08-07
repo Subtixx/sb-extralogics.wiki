@@ -22,3 +22,19 @@ datawire.sendData(data, dataType, nodeId)
 -- @returns true if valid data was received
 datawire.receiveData(_, _, args)
 ```
+
+Sample:
+```
+function init(virtual)
+    if virtual then return end
+    datawire.init()
+end
+
+function onNodeConnectionChange()
+    datawire.onNodeConnectionChange()
+end
+
+function update(dt)
+    datawire.update()
+end
+```
