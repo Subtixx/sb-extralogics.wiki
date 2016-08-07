@@ -1,3 +1,6 @@
+## Description
+> The binarizer strips the datawire informations and only leaves analog (1/0) signals
+
 ## Type
 > Analog/Digital
 
