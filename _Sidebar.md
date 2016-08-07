@@ -3,6 +3,7 @@
 * [[Binarizer]]
 * [[Activator]]
 * [[Advanced Timer]]
+* [[Entity Detector|Entity-Detector]]
 
 ## Digital
 * [[Comparator]]
