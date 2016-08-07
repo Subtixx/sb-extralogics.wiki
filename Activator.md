@@ -1,3 +1,6 @@
+## Description
+> The activator triggers the onInteractive event where the crosshair is pointing. For activating it needs a signal on input 1
+
 ## Type
 > Analog
 
