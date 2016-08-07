@@ -5,3 +5,7 @@
 ![](http://i.imgur.com/UWEJnym.png)
 
 ## Crafting recipe
+
+
+## Objectname
+`linkdisplay`
