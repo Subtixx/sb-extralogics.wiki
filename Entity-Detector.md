@@ -28,14 +28,15 @@
 ![](http://i.imgur.com/QwhXtP5.png) ![](http://i.imgur.com/Lmj7Ild.png) ![](http://i.imgur.com/F5u6AXu.png) ![](http://i.imgur.com/JrF6A41.png) ![](http://i.imgur.com/rGdmDD1.png)
 
 ## IO
+![](http://i.imgur.com/JL03AHX.png)
 
 ### Inputs
- 1. Activate
+ -
 
 ### Outputs
- -
+ 1. Detected (1) / Nothing (0)
 
 ## Crafting recipe
 
 ## Object name
-`activator`
+`detector`
