@@ -1,5 +1,6 @@
 ## Digital
 * [[Comparator]]
+* [[Operator]]
 * [[Counter]]
 * [[Entity Scanner|Entity-Scanner]]
 * [[Link Display|Link-Display]]
