@@ -1,6 +1,6 @@
 
 ## Type
-> Analog/Digital
+> Analog
 
 ## States
 
