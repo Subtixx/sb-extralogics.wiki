@@ -11,7 +11,7 @@
 ### Divide
 ![](http://i.imgur.com/HIHcbVI.png)
 
-## Crafting recipes
+## Crafting recipe
 
 ## Objectname
 `operator`
