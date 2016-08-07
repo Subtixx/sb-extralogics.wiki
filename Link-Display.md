@@ -1,3 +1,6 @@
+## Type
+> Digital
+
 ## Float representation
 ![](http://i.imgur.com/gskPoV9.png)
 
