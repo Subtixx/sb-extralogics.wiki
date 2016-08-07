@@ -1,3 +1,5 @@
+## Description
+> The memory can lock the input, output or both signals. If a signal is locked, it can only be changed by unlocking it again
 
 ## Type
 > Digital/Analog
