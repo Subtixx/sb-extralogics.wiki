@@ -18,8 +18,3 @@
 * [[Small Link Display|Small-Link-Display]]
 * [[Wiretap]]
 * [[Memory]]
-
-## API
-* [[Datawire API|Datawire-API]]
-* [[Fluid API|Fluid-API]]
-* [[Energy API|Energy API]]
