@@ -18,7 +18,7 @@
  6. F
  7. G
 
-![](http://i.imgur.com/uKmO6JL.png)
+![](http://i.imgur.com/uKmO6JL.png) ![](http://i.imgur.com/hwj8q1s.png)
 
 ### Outputs
  -
