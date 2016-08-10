@@ -24,7 +24,7 @@
  13. L
  14. M
 
-![](http://i.imgur.com/uKmO6JL.png) ![](http://i.imgur.com/hwj8q1s.png)
+![](http://i.imgur.com/0sqUB1b.gif) ![](http://i.imgur.com/9RR7dIi.png)
 
 ### Outputs
  -
