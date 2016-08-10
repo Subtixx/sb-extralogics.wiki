@@ -9,6 +9,7 @@
 * [[Entity Detector|Entity-Detector]]
 * [[Effect Station|Effect-Station]]
 * [[Seven segment display|Seven-segment-display]]
+* [[Fourteen segment display|Fourteen-segment-display]]
 
 ## Digital
 * [[Comparator]]
