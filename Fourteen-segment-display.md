@@ -1,5 +1,5 @@
 ## Description
-> Displays numbers
+> Displays numbers and letters
 
 ## Type
 > Analog
