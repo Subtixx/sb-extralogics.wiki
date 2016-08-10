@@ -8,6 +8,7 @@
 * [[Advanced Timer]]
 * [[Entity Detector|Entity-Detector]]
 * [[Effect Station|Effect-Station]]
+* [[Seven segment display|Seven-segment-display]]
 
 ## Digital
 * [[Comparator]]
