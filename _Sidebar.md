@@ -15,6 +15,7 @@
 ![](https://camo.githubusercontent.com/f23b4f4aaecd95f2312a81cdd607a31a09bbd26c/687474703a2f2f692e696d6775722e636f6d2f6b786f6e4572682e706e67) [[Entity Detector|Entity-Detector]]
 
 [[Effect Station|Effect-Station]]
+
 [[Seven segment display|Seven-segment-display]]
 
 [[Fourteen segment display|Fourteen-segment-display]]
