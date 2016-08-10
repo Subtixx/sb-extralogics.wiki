@@ -32,4 +32,4 @@
 ## Crafting recipe
 
 ## Object name
-`sevensegmentdisplay`
+`fourteensegmentdisplay`
