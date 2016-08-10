@@ -1,3 +1,5 @@
+* [[Home|Home]]
+
 ## Samples
 * [[Auto Healing with the Effect Station|Sample-Autohealer]]
 
