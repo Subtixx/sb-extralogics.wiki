@@ -5,7 +5,7 @@
 > Digital
 
 ## States
-![](http://i.imgur.com/Oh5sJqR.png)
+![](http://i.imgur.com/zH8x8lg.png)
 
 ## IO
 -
