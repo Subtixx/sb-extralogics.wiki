@@ -19,6 +19,10 @@
 ### Outputs
 1. Constant
 
+## Sample
+Constant (Set to "EXTRA LOGIC") + Linkdisplay
+![](http://i.imgur.com/0X91Jaz.png)
+
 ## Crafting recipe
 
 ## Objectname
