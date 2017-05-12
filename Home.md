@@ -13,6 +13,7 @@ Welcome to the sb-extralogics wiki!
 [![Fourteen Segment Display](http://i.imgur.com/00000.png)](https://github.com/Subtixx/sb-extralogics/wiki/Fourteen-segment-display)
 
 ## Digital
+[![](http://i.imgur.com/Oh5sJqR.png)](https://github.com/Subtixx/sb-extralogics/wiki/Constant)
 [![](http://i.imgur.com/IMjtcb1.png)](https://github.com/Subtixx/sb-extralogics/wiki/Comparator)
 [![](http://i.imgur.com/4684AJ7.png)](https://github.com/Subtixx/sb-extralogics/wiki/Operator)
 [![](http://i.imgur.com/siei2bi.png)](https://github.com/Subtixx/sb-extralogics/wiki/Counter)
