@@ -21,6 +21,8 @@
 [[Fourteen segment display|Fourteen-segment-display]]
 
 ## Digital
+[[Constant]]
+
 ![](https://camo.githubusercontent.com/38eac476e18cb1834672d6975a1934d9e3265a39/687474703a2f2f692e696d6775722e636f6d2f494d6a746362312e706e67) [[Comparator]]
 
 ![](https://camo.githubusercontent.com/735eb88fc9d18032b1cc69c8f50a7abfcd9ea7d9/687474703a2f2f692e696d6775722e636f6d2f34363834414a372e706e67) [[Operator]]
