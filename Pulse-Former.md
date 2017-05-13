@@ -7,6 +7,9 @@
 ## States
 ![](http://i.imgur.com/1OeDqfG.png)
 
+## GUI
+![](http://i.imgur.com/4NQ7Etf.png)
+
 ## IO
 ![](http://i.imgur.com/JQCIWSD.png)
 
