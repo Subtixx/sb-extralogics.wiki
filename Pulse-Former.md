@@ -2,7 +2,7 @@
 > Turns a continuous signal into a short burst. 
 
 ## Type
-> Analog/Digital
+> Analog
 
 ## States
 ![](http://i.imgur.com/1OeDqfG.png)
