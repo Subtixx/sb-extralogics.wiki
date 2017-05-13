@@ -5,7 +5,12 @@
 > Analog
 
 ## States
+
+### Off
 ![](http://i.imgur.com/v2g5mhI.png)
+
+### On
+![](http://i.imgur.com/FZYjJBe.png)
 
 ## GUI
 ![](http://i.imgur.com/e75jl5b.png)
